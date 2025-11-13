@@ -1,0 +1,11 @@
+
+To
+$person.name
+$person.address.street
+$person.address.town
+
+Dear #if($person.gender && $person.gender.toString() == "FEMALE")Ms. #end$person.firstName $person.name,
+I would like to invite you to a party this Saturday, 8PM at my place.
+Cheers, me
+
+--------------------------------------------------
